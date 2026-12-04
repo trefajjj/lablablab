@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+input {
+  width: 60px;
+}
+
+#hint {
+  color: gray;
+}
+
+#saved {
+  color: green;
+}
+
+button, a {
+  display: inline-block;
+  margin: 10px;
+  padding: 8px 16px;
+  background-color: #4a7bd0;
+  color: white;
+  border: none;
+  text-decoration: none;
+  font-size: 16px;
+}

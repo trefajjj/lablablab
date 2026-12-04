@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Настройки</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <h1>Настройки</h1>
+  <form name="settingsForm">
+    <label>Количество фигур:
+      <input type="number" name="count" value="8">
+    </label>
+    <button type="submit">Сохранить</button>
+    <p id="hint" hidden>Введите число от 4 до 20</p>
+  </form>
+  <p id="saved" hidden>Настройки сохранены!</p>
+  <a href="start.html">Назад</a>
+  <script src="settings.js"></script>
+</body>
+</html>

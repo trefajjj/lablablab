@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Игра</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <h1>Разложи фигуры по корзинам</h1>
+  <p>Очки: <span id="score">0</span> | Ошибки: <span id="errors">0</span></p>
+  <p id="message">Выберите фигуру</p>
+
+  <div id="field">
+    <div class="basket" data-type="circle">Круги</div>
+    <div id="shapes"></div>
+    <div class="basket" data-type="triangle">Треугольники</div>
+  </div>
+
+  <p>Можно и с клавиатуры: 1 — положить в «Круги», 2 — в «Треугольники».</p>
+  <a href="start.html">В меню</a>
+
+  <script src="game.js"></script>
+</body>
+</html>
